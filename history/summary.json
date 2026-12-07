@@ -10,11 +10,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 412,
-    "timeDay": 441,
-    "timeWeek": 477,
-    "timeMonth": 412,
-    "timeYear": 412,
+    "time": 413,
+    "timeDay": 420,
+    "timeWeek": 458,
+    "timeMonth": 413,
+    "timeYear": 413,
     "dailyMinutesDown": {}
   },
   {
@@ -22,19 +22,20 @@
     "url": "https://live.savewithsail.com/api/v1/merchants?limit=1",
     "icon": "https://icons.duckduckgo.com/ip3/live.savewithsail.com.ico",
     "slug": "platform-api",
-    "status": "up",
+    "status": "down",
     "uptime": "99.84%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "99.45%",
+    "uptimeDay": "99.98%",
+    "uptimeWeek": "99.44%",
     "uptimeMonth": "99.84%",
     "uptimeYear": "99.84%",
     "time": 252,
-    "timeDay": 362,
-    "timeWeek": 312,
+    "timeDay": 241,
+    "timeWeek": 311,
     "timeMonth": 252,
     "timeYear": 252,
     "dailyMinutesDown": {
-      "2026-12-04": 56
+      "2026-12-04": 56,
+      "2026-12-07": 0
     }
   },
   {
@@ -42,19 +43,20 @@
     "url": "https://live.sail-platform.com/api/v1/",
     "icon": "https://icons.duckduckgo.com/ip3/live.sail-platform.com.ico",
     "slug": "benefit-connect-api",
-    "status": "up",
-    "uptime": "99.84%",
-    "uptimeDay": "100.00%",
+    "status": "down",
+    "uptime": "99.85%",
+    "uptimeDay": "99.99%",
     "uptimeWeek": "99.45%",
-    "uptimeMonth": "99.84%",
-    "uptimeYear": "99.84%",
+    "uptimeMonth": "99.85%",
+    "uptimeYear": "99.85%",
     "time": 297,
-    "timeDay": 498,
-    "timeWeek": 354,
+    "timeDay": 300,
+    "timeWeek": 356,
     "timeMonth": 297,
     "timeYear": 297,
     "dailyMinutesDown": {
-      "2026-12-04": 56
+      "2026-12-04": 56,
+      "2026-12-07": 0
     }
   }
 ]
