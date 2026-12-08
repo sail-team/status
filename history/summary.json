@@ -22,20 +22,21 @@
     "url": "https://live.savewithsail.com/api/v1/merchants?limit=1",
     "icon": "https://icons.duckduckgo.com/ip3/live.savewithsail.com.ico",
     "slug": "platform-api",
-    "status": "down",
-    "uptime": "99.84%",
-    "uptimeDay": "99.98%",
-    "uptimeWeek": "99.44%",
-    "uptimeMonth": "99.84%",
-    "uptimeYear": "99.84%",
-    "time": 252,
-    "timeDay": 241,
-    "timeWeek": 311,
-    "timeMonth": 252,
-    "timeYear": 252,
+    "status": "up",
+    "uptime": "99.78%",
+    "uptimeDay": "98.34%",
+    "uptimeWeek": "99.21%",
+    "uptimeMonth": "99.78%",
+    "uptimeYear": "99.78%",
+    "time": 250,
+    "timeDay": 223,
+    "timeWeek": 300,
+    "timeMonth": 250,
+    "timeYear": 250,
     "dailyMinutesDown": {
       "2026-12-04": 56,
-      "2026-12-07": 0
+      "2026-12-08": 19,
+      "2026-12-07": 5
     }
   },
   {
@@ -43,20 +44,21 @@
     "url": "https://live.sail-platform.com/api/v1/",
     "icon": "https://icons.duckduckgo.com/ip3/live.sail-platform.com.ico",
     "slug": "benefit-connect-api",
-    "status": "down",
-    "uptime": "99.85%",
-    "uptimeDay": "99.99%",
-    "uptimeWeek": "99.45%",
-    "uptimeMonth": "99.85%",
-    "uptimeYear": "99.85%",
-    "time": 297,
-    "timeDay": 300,
-    "timeWeek": 356,
-    "timeMonth": 297,
-    "timeYear": 297,
+    "status": "up",
+    "uptime": "99.78%",
+    "uptimeDay": "98.36%",
+    "uptimeWeek": "99.21%",
+    "uptimeMonth": "99.78%",
+    "uptimeYear": "99.78%",
+    "time": 295,
+    "timeDay": 262,
+    "timeWeek": 341,
+    "timeMonth": 295,
+    "timeYear": 295,
     "dailyMinutesDown": {
       "2026-12-04": 56,
-      "2026-12-07": 0
+      "2026-12-08": 19,
+      "2026-12-07": 5
     }
   }
 ]
