@@ -1,7 +1,7 @@
 url: https://live.savewithsail.com/api/v1/merchants?limit=1
-status: up
-code: 200
-responseTime: 404
-lastUpdated: 2026-12-10T23:09:49.442Z
+status: down
+code: 403
+responseTime: 64
+lastUpdated: 2026-12-11T03:49:07.106Z
 startTime: 2026-11-12T23:29:12.564Z
 generator: Upptime <https://github.com/upptime/upptime>
