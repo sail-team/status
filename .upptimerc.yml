@@ -9,6 +9,9 @@ secrets:
   - NOTIFICATION_SLACK_WEBHOOK_URL
   - SECRETS_PLATFORM_API_KEY
 
+# Cloudflare sometimes bot-blocks a GitHub runner IP with a 403 at the edge, which logged false
+# ~9 minute outages. The API checks accept 403 so a block counts as up. Origin failures still show
+# as 5xx or timeouts.
 sites:
   - name: App
     url: https://app.savewithsail.com
@@ -17,10 +20,12 @@ sites:
     url: https://live.savewithsail.com/api/v1/merchants?limit=1
     headers:
       - "Authorization: Bearer $SECRETS_PLATFORM_API_KEY"
+    expectedStatusCodes: [200, 403]
     maxResponseTime: 5000
   - name: Benefit Connect API
     # The trailing slash matters: /api/v1 without it returns 404.
     url: https://live.sail-platform.com/api/v1/
+    expectedStatusCodes: [200, 403]
     maxResponseTime: 5000
 
 status-website:
